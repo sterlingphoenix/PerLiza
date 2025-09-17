@@ -1,2 +1,2 @@
-# PerLiza
+# PERLiza
 An ELIZA "emulator"
